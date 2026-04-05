@@ -1,0 +1,43 @@
+{
+  "name": "@ydx927850/weather-clothing-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for weather query and clothing recommendations",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "weather-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "weather",
+    "clothing",
+    "recommendation"
+  ],
+  "author": "ydx927850",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ydx927850/weather-clothing-mcp-server.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  }
+}
